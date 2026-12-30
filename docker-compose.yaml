@@ -1,0 +1,11 @@
+services:
+  react-app:
+    image: vishalsagwal/react-election-portal
+    build:
+      context: .                
+      dockerfile: Dockerfile
+    container_name: election_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+   
