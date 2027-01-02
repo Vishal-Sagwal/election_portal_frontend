@@ -13,7 +13,7 @@ export default function Home() {
 
   return (
     <div className="home">
-      <h1>{settings?.electionTitle || 'USA Presidential Election'}</h1>
+      <h1>{'USA Presidential Election'}</h1>
       <p className="subtitle">
         Welcome to the Election Portal. Explore candidates, read their agendas & promises,
         and cast your vote.
